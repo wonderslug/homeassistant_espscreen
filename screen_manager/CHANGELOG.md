@@ -1,3 +1,7 @@
+## Unreleased
+
+- **Standby from a sensor.** In a screen's Standby card, under Auto standby, **Sensor standby** takes a presence sensor (a binary sensor, an input boolean or a switch). When it turns on, the screen wakes, and Auto standby's time runs as usual. When it turns off, the screen goes to standby after a delay you choose (**Standby when it turns off**, right away to 10 minutes), with Auto standby on or off, and with **Screen off** the glass goes dark, also when the screen was already in standby. A touch keeps it lit for at least 30 seconds while the room is empty. Needs the screen's next firmware update.
+
 ## 0.4.124 (firmware 0.77.1 for sensecapd1)
 
 - **The SenseCAP Indicator keeps its colours.** Since app 0.4.111 a SenseCAP Indicator could start with wrong or pale colours after its power had been off, with an earlier picture behind the page, and a restart did not help. Its panel was no longer reset before it was set up; now it is. Press Update on your SenseCAP to get it: the colours come back as the screen restarts. Tested on a D1 by taking its power away before and after. GitHub #512.
